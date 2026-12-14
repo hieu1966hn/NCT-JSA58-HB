@@ -1,12 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
 <body>
-    
-    <script src="./SS4.js"></script>
+    <!-- <p id="code1">The eagle is in the</p>
+    <p id="code2">The fox is in the</p>
+    <p id="code3">snuck into the garden last night.</p>
+    <p id="code4">They said it would rain</p>
+    <p id="code5">Does the red robin crow at</p>
+    <p id="code6">Where can I find Mr.</p>
+    <p id="code7">I told the boys to bring tea and</p>
+    <p id="code8">Where's my dough? The cake won’t</p>
+    <p id="code9">My watch stopped at</p>
+    <p id="code10">barking, can’t fly without umbrella.</p>
+    <p id="code11">The green canary flies at</p>
+    <p id="code12">The oyster owns a fine</p> -->
+
+
+    <!-- Bài thực hành -->
+     <form id="info">
+        FirstName: <input type="text"  name="firstname" value="David">
+        LastName: <input type="text" name="lastname" value="Beckham">
+     </form>
+
+     <script>
+        let form = document.getElementById("info")
+        let firstname = form.firstname.value // lấy ra giá trị của thẻ con input này
+        let lastname = form.lastname.value
+        console.log(firstname + lastname);
+
+
+        /// Đặt màu nền cho thẻ form
+        form.style.backgroundColor = "brown"
+     </script>
+
+
+    <script>
+        // Viết code JS ở đây
+        // let access = document.getElementById("code9") // Lấy ra thẻ có id là "code9"
+        // console.log("access: ", access);
+        // let code = access.innerHTML // Lấy ra nội dung bên trong thẻ p đó
+        // code = code + " Midnight" 
+        // alert(code) // hiển thị thông báo lên màn hình web
+        // access.innerHTML = code // Cập nhật lại nội dung thẻ p
+
+
+
+        ///// Lấy ra toàn bộ thẻ p trong html 
+        let p = document.getElementsByTagName('p')
+        console.log("p: ", p);
+        p[10] = p[10] + " east"
+        p[10].innerHTML = p[10].innerHTML + " east"
+
+
+    </script>
+
+
+
+    <!-- <script src="./SS4.js"></script> -->
+    <!-- <script src="./object.js"></script> -->
 </body>
+
 </html>
