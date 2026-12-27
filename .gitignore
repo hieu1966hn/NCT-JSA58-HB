@@ -1,1 +1,15 @@
 .DS_Store
+*.xlsx
+~$*.xlsx
+*.docx
+~$*.docx
+JSA58_DAP_AN_VA_BAREM_CP1.md
+scripts/
+
+Chấm bài thực hành
+
+Nộp bài CP1
+
+CP1_Starter
+
+Cham_BTVN

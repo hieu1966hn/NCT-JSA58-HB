@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form id="registerForm">
+        <input type="text" name="userName" placeholder="Nhập username">
+        <input type="text" name="password" placeholder="Nhập password">
+        <!-- Nut submit -->
+         <button type="submit">Submit</button> 
+    </form>
+
+    <script>
+        // Code lấy dữ liệu từ HTML Form
+        const registerForm = document.getElementById("registerForm"); // lấy ra thẻ form
+        registerForm.addEventListener("submit", function(event){
+            event.preventDefault(); // Ngăn sự kiện reload mặc định của trình duyệt
+            const user = {
+                username: registerForm.username.value.trim(),
+                password: registerForm.password.value.trim(),
+            }
+            console.log("user: ", user); /// Lên trình duyệt để xem kết quả 
+        })
+    </script>
+
+
+    <script src="./SS5.js"></script>
+</body>
+
+</html>
